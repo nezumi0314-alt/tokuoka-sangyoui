@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="google-shite-verification" content="290-H_SEPlx0WVqi_LZMVMNFzsMPcBVjd_CrsGRcZCo" />
+  <meta name="google-site-verification" content="290-H_SEPlx0WVqi_LZMVMNFzsMPcBVjd_CrsGRcZCo" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>徳岡優生 産業医オフィス</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -156,6 +156,20 @@
     .hero-btn:hover {
       background: var(--sage-dark);
       transform: translateY(-1px);
+    }
+
+    .hero-sub-link {
+      display: block;
+      margin-top: 20px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.75);
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      transition: color 0.2s;
+    }
+
+    .hero-sub-link:hover {
+      color: var(--white);
     }
 
     /* ── SECTIONS ── */
@@ -531,6 +545,105 @@
       margin: 12px 0;
     }
 
+    /* ── LECTURE ── */
+    .lecture-intro {
+      font-size: 14px;
+      color: var(--text-light);
+      margin-bottom: 40px;
+      line-height: 2;
+      text-align: center;
+    }
+
+    .lecture-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .lecture-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+
+    .lecture-card-num {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .lecture-card h3 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 14px;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .lecture-meta {
+      font-size: 12px;
+      color: var(--text-light);
+      line-height: 2;
+    }
+
+    .lecture-meta dt {
+      font-weight: 500;
+      color: var(--text);
+      margin-top: 6px;
+    }
+
+    .lecture-meta dd {
+      margin-left: 0;
+    }
+
+    .lecture-more {
+      font-size: 13px;
+      color: var(--text-light);
+      margin-bottom: 36px;
+      line-height: 2;
+      text-align: center;
+    }
+
+    .lecture-info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .lecture-info-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 24px;
+    }
+
+    .lecture-info-item dt {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .lecture-info-item dd {
+      font-size: 13px;
+      color: var(--text);
+      line-height: 1.8;
+      margin-left: 0;
+    }
+
+    @media (max-width: 640px) {
+      .lecture-grid { grid-template-columns: 1fr; }
+      .lecture-info-grid { grid-template-columns: 1fr; }
+    }
+
     /* ── CONTACT ── */
     .contact-section {
       background: linear-gradient(135deg, #eef4ee 0%, #eef1f4 100%);
@@ -707,6 +820,7 @@
     <a href="#profile">プロフィール</a>
     <a href="#qa">Q&amp;A</a>
     <a href="#column">コラム</a>
+    <a href="#lecture">研修・講演</a>
     <a href="#contact" class="btn-contact">まずはご相談ください</a>
   </nav>
 </header>
@@ -718,6 +832,7 @@
     <h1>健康に働き続けられる職場を、<br><em>一緒につくります。</em></h1>
     <p class="hero-desc">福山市を中心に、医療と職場をつなぐ産業医として<br>企業の健康課題に向き合います。</p>
     <a href="#contact" class="hero-btn">まずはご相談ください</a>
+    <a href="#lecture" class="hero-sub-link">研修・講演のご依頼はこちら →</a>
   </div>
 </section>
 
@@ -752,8 +867,8 @@
         <td>場所を問わず対応</td>
       </tr>
       <tr>
-        <td>衛生講話</td>
-        <td>メンタルヘルスをテーマに別途対応可</td>
+        <td>研修・講演</td>
+        <td>メンタルヘルス・アルコール問題・認知症など、テーマに合わせて対応可。<a href="#lecture" style="color:var(--accent);text-decoration:none;font-weight:500;">詳細はこちら →</a></td>
       </tr>
     </table>
   </div>
@@ -865,7 +980,7 @@
 
     <div class="column-grid">
 
-      <!-- 最新記事1（第1回：騒音性難聴） -->      <article class="column-card">        <div class="column-meta">          <span class="column-tag">健康管理</span>          <span class="column-date">2026年11月</span>        </div>        <h3>職場の騒音が引き起こす難聴——事業者が知っておくべき法令上の義務と産業医との連携</h3>        <p>工場や建設現場、印刷・食品加工業など、大きな機械音や設備音が日常的に発生する職場では、長期にわたる騒音ばく露によって聴力が徐々に低下する「騒音性難聴」が起こることがあります。騒音性難聴の特徴は、自覚症状が出にくく進行がゆっくりであることです。初期には4,000Hz付近の高音域から聴力が落ち始めるため、本人が気づかないまま業務を続けてしまうケースが少なくありません。いったん失われた聴力は回復が難しく、早期発見・早期対応が何より重要です。</p>        <p>具体的な健康被害としては、難聴そのものに加え、耳鳴りが慢性化することもあります。聴力が低下すると日常的なコミュニケーションが困難になるほか、危険を知らせる音や警報が聞き取りにくくなり、労働災害のリスクが高まる点も見逃せません。職場での騒音問題は、個人の健康だけでなく、職場全体の安全にも関わる問題です。</p>        <hr class="column-divider">        <p>騒音性難聴の予防については、「騒音障害防止のためのガイドライン」（厚生労働省）および労働安全衛生規則に基づく対応が事業者に求められています。等価騒音レベルが85dB以上となる作業場では、防音保護具（耳栓・耳覆い）の使用や、発生源対策・作業時間の短縮などの工学的・管理的対策が必要です。また、強烈な騒音を発する業務に常時従事する労働者に対しては、特殊健康診断（聴力検査）の実施が義務付けられています。産業医は健診結果の判定・意見具申、保護具の適切な選択・着用指導、職場巡視を通じた騒音環境の評価など、幅広い場面で支援が可能です。職場の騒音対策や健診結果の取り扱いについて不安がある場合は、ぜひ産業医にご相談ください。</p>      </article>      <!-- 最新記事1 -->
+      <!-- 最新記事1 -->
       <article class="column-card">
         <div class="column-meta">
           <span class="column-tag">健康管理</span>
@@ -984,6 +1099,67 @@
     </div>
 
     <p class="column-note">※ 今後も随時更新していきます。職場の健康管理に関してご不明な点は、お気軽にお問い合わせください。</p>
+  </div>
+</section>
+
+<!-- LECTURE -->
+<section id="lecture">
+  <div class="section-inner">
+    <p class="section-label">Lecture / Training</p>
+    <h2 class="section-title">研修・講演</h2>
+    <p class="lecture-intro">精神科医・産業医の立場から、職場のメンタルヘルスや健康管理に関する研修・講演をお受けしています。<br>内容や時間は、貴社・貴団体のご要望に合わせて調整いたします。</p>
+
+    <div class="lecture-grid">
+      <div class="lecture-card">
+        <p class="lecture-card-num">MENU 01</p>
+        <h3>管理職のための<br>ラインケア研修</h3>
+        <dl class="lecture-meta">
+          <dt>対象</dt>
+          <dd>管理職・リーダー層</dd>
+          <dt>時間</dt>
+          <dd>60〜90分</dd>
+          <dt>内容</dt>
+          <dd>部下の不調に気づくサイン、声のかけ方、産業医や専門機関へのつなぎ方、休職と復職の流れ</dd>
+        </dl>
+      </div>
+      <div class="lecture-card">
+        <p class="lecture-card-num">MENU 02</p>
+        <h3>職場のアルコール問題<br>とその対応</h3>
+        <dl class="lecture-meta">
+          <dt>対象</dt>
+          <dd>管理職・人事労務担当者・一般従業員</dd>
+          <dt>時間</dt>
+          <dd>60〜90分</dd>
+          <dt>内容</dt>
+          <dd>飲酒が健康・業務に与える影響、問題に早く気づく方法、本人への伝え方、相談先や治療へのつなぎ方</dd>
+        </dl>
+      </div>
+      <div class="lecture-card">
+        <p class="lecture-card-num">MENU 03</p>
+        <h3>高齢の従業員と<br>認知症の基礎知識</h3>
+        <dl class="lecture-meta">
+          <dt>対象</dt>
+          <dd>管理職・人事労務担当者・介護に関わる従業員</dd>
+          <dt>時間</dt>
+          <dd>60〜90分</dd>
+          <dt>内容</dt>
+          <dd>認知症の基礎知識、職場で気づく変化のサイン、介護と仕事の両立支援</dd>
+        </dl>
+      </div>
+    </div>
+
+    <p class="lecture-more">上記のほか、セルフケア・ストレスチェック後の職場改善・健康経営など、テーマはご相談ください。<br>自治体や医療・介護職向けの講演実績もあります。</p>
+
+    <dl class="lecture-info-grid">
+      <div class="lecture-info-item">
+        <dt>実施形式</dt>
+        <dd>対面・オンラインどちらにも対応しています</dd>
+      </div>
+      <div class="lecture-info-item">
+        <dt>費用</dt>
+        <dd>内容・時間・人数・会場までの距離に応じてお見積もりいたします。まずはお気軽にご相談ください</dd>
+      </div>
+    </dl>
   </div>
 </section>
 
