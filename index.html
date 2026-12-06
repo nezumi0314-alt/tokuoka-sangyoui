@@ -107,6 +107,25 @@
       justify-content: center;
       text-align: center;
       padding: 100px 24px 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900' viewBox='0 0 900 900'%3E%3Cg fill='none' stroke='%237a9e7a' stroke-opacity='0.10'%3E%3Ccircle cx='450' cy='450' r='380' stroke-width='1'/%3E%3Ccircle cx='450' cy='450' r='300' stroke-width='0.8'/%3E%3Ccircle cx='450' cy='450' r='220' stroke-width='0.6'/%3E%3Cpath d='M450 70 Q560 180 450 290 Q340 180 450 70Z' stroke-width='1'/%3E%3Cpath d='M450 610 Q560 720 450 830 Q340 720 450 610Z' stroke-width='1'/%3E%3Cpath d='M70 450 Q180 340 290 450 Q180 560 70 450Z' stroke-width='1'/%3E%3Cpath d='M610 450 Q720 340 830 450 Q720 560 610 450Z' stroke-width='1'/%3E%3Cpath d='M160 160 Q240 100 280 200 Q200 260 160 160Z' stroke-width='0.8'/%3E%3Cpath d='M740 160 Q800 240 700 280 Q640 200 740 160Z' stroke-width='0.8'/%3E%3Cpath d='M160 740 Q100 660 200 620 Q260 700 160 740Z' stroke-width='0.8'/%3E%3Cpath d='M740 740 Q660 800 620 700 Q700 640 740 740Z' stroke-width='0.8'/%3E%3Cline x1='450' y1='70' x2='450' y2='830' stroke-width='0.5'/%3E%3Cline x1='70' y1='450' x2='830' y2='450' stroke-width='0.5'/%3E%3Cline x1='184' y1='184' x2='716' y2='716' stroke-width='0.4'/%3E%3Cline x1='716' y1='184' x2='184' y2='716' stroke-width='0.4'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 600px 600px;
+      background-position: center;
+      background-repeat: no-repeat;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
     }
 
     .hero-inner { max-width: 680px; }
@@ -979,19 +998,6 @@
     <p class="section-body">企業の担当者の方に向けて、職場の健康管理に関するトピックをお届けします。現場の精神科医・産業医として感じること、知っておくと役立つ知識を、できるだけわかりやすい言葉で書いていきます。</p>
 
     <div class="column-grid">
-
-      <!-- 第2回 長時間労働と過重労働面談 -->
-      <article class="column-card">
-        <div class="column-meta">
-          <span class="column-tag">健康管理</span>
-          <span class="column-date">2026年12月</span>
-        </div>
-        <h3>残業が続く社員を守る「過重労働面談」とは――産業医との連携で過労を防ぐ</h3>
-        <p>長時間にわたる残業が続くと、脳・心臓疾患（いわゆる「過労死」）やメンタルヘルス不調のリスクが高まります。疲労が蓄積した状態では集中力・判断力が低下し、ミスや事故にもつながりやすくなります。特に繁忙期や人手不足の職場では、特定の社員に業務が集中しがちで、本人が自覚する前に健康が損なわれているケースも少なくありません。</p>
-        <p>こうした状況に対応するために設けられているのが「過重労働面談（医師による面接指導）」です。長時間労働による疲労の蓄積が認められる社員に対し、産業医などの医師が個別に面談を行い、健康状態の確認・就業上の対応検討・本人へのアドバイスを行います。面談を通じて早期に問題を把握することが、取り返しのつかない健康被害を防ぐ第一歩となります。</p>
-        <hr>
-        <p>労働安全衛生法第66条の8では、1か月の時間外・休日労働が80時間を超え、疲労の蓄積が認められる社員から申出があった場合、事業者は医師による面接指導を実施する義務があります（2019年の改正により、高度プロフェッショナル制度対象者は100時間超で申出なく実施）。また、面接指導の実施後、医師の意見を踏まえて就業上の措置（業務量の削減・深夜業の制限など）を講じることも事業者の義務です。対象者が「申し出ない」だけで面談が行われないケースが多く見られますが、申出の有無にかかわらず、会社側から積極的に声をかける仕組みを整えておくことが重要です。毎月の勤怠データと産業医を連携させ、対象者を漏れなく把握できる体制づくりを、ぜひ産業医にご相談ください。</p>
-      </article>
 
       <!-- 最新記事1 -->
       <article class="column-card">
